@@ -1,25 +1,62 @@
-<h1 style="color: rgb(0, 0, 0);">Olá! Eu sou Marques Souza🖐️</h1>
+```html
+<div align="center">
 
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marques-wsouza/)
+# Olá! Eu sou Marques Souza 👋
 
-<h2>Skills</h2>
+### Desenvolvedor Java Júnior | Back-end | Spring Boot | SQL
 
-<div class="skills-container" style="display: inline-block;">
-  <img align="center" alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img align="center" alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img align="center" alt="Javascript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img align="center" alt="Typescript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-  <img align="center" alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
-  <img align="center" alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
-</div><br>
+Construindo APIs e soluções back-end com Java e Spring Boot.
 
-👨‍💻 Apaixonado por tecnologias, sempre em busca de aprender, criar e transformar ideias em soluções inovadoras. 🚀
+[LinkedIn](https://www.linkedin.com/in/marques-wsouza/) • [E-mail](mailto:marques.wsouza357@gmail.com)
 
-## 📞 **Contatos**
+</div>
 
-Se você deseja entrar em contato, seja para discutir projetos, oportunidades ou apenas para trocar ideias, fique à vontade para me enviar uma mensagem pelos seguintes canais:
+---
 
-- **📧 Email**: [marques.wsouza357@gmail.com](mailto:marques.wsouza357@gmail.com)
-- **📱 WhatsApp**: [Marques Souza](https://wa.me/5561994057043)
+<div align="center">
 
-Estou sempre disponível para conversar sobre novas ideias e oportunidades! 🚀
+[🏠 Início](#início) • [👨‍💻 Sobre](#sobre-mim) • [🚀 Projetos](#projetos) • [🛠️ Tecnologias](#tecnologias) • [📞 Contato](#contato)
+
+</div>
+
+---
+
+## Sobre mim
+
+Sou desenvolvedor com foco em Back-end Java, interessado na construção de APIs REST, integração de sistemas e desenvolvimento de soluções utilizando Spring Boot.
+
+Gosto de transformar ideias em projetos práticos, buscando escrever código organizado, funcional e de fácil manutenção.
+
+## Projetos
+
+*Em construção — aqui ficará a galeria com imagens reais dos meus projetos, cada uma com link para o repositório ou aplicação.*
+
+## Tecnologias
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+
+</div>
+
+## Contato
+
+- **LinkedIn:** [Marques Souza](https://www.linkedin.com/in/marques-wsouza/)
+- **E-mail:** [marques.wsouza357@gmail.com](mailto:marques.wsouza357@gmail.com)
+- **WhatsApp:** [Entrar em contato](https://wa.me/5561994057043)
+
+---
+
+<div align="center">
+
+Desenvolvido com dedicação por Marques Souza 🚀
+
+</div>
+```
