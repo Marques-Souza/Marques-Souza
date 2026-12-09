@@ -166,7 +166,12 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
 </p>
 <br>
 
+<a id="contato"></a>
+
 ## Contato
 
-<a href="https://www.linkedin.com/in/marques-wsouza/"><img src="https://img.shields.io/badge/LinkedIn-marques--wsouza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="
+<p align="left">
+  <a href="https://www.linkedin.com/in/marques-wsouza/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
