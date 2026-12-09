@@ -1,232 +1,180 @@
-<a name="inicio"></a>
+<a id="inicio"></a>
 
-<!-- ==================== BARRA DE NAVEGAÇÃO SUPERIOR ==================== -->
 <div align="center">
 
-  <p>
-    <a href="#inicio"><code>Início</code></a> •
-    <a href="#sobre-mim"><code>Sobre mim</code></a> •
-    <a href="#projetos"><code>Projetos</code></a> •
-    <a href="#tecnologias"><code>Tecnologias</code></a> •
-    <a href="#contato"><code>Contato</code></a>
-  </p>
+<img src="assets/banner.svg" alt="Marques Souza — Desenvolvedor Java Júnior | Back-end" width="100%">
 
-  <!-- ==================== CABEÇALHO VISUAL DE IMPACTO ==================== -->
-  <!-- Salve o SVG fornecido abaixo em assets/banner.svg no repositório Marques-Souza/Marques-Souza -->
-  <img src="./assets/banner.svg" alt="Marques Souza — Desenvolvedor Java Júnior | Back-end" width="100%" />
+<br>
 
-  <h3>Desenvolvimento de APIs RESTful robustas, seguras e bem estruturadas com Java e Spring Boot.</h3>
+<a href="#inicio"><img src="https://img.shields.io/badge/IN%C3%8DCIO-4F46E5?style=for-the-badge" alt="Início"></a>
+<a href="#sobre-mim"><img src="https://img.shields.io/badge/SOBRE_MIM-4F46E5?style=for-the-badge" alt="Sobre mim"></a>
+<a href="#projetos"><img src="https://img.shields.io/badge/PROJETOS-4F46E5?style=for-the-badge" alt="Projetos"></a>
+<a href="#tecnologias"><img src="https://img.shields.io/badge/TECNOLOGIAS-4F46E5?style=for-the-badge" alt="Tecnologias"></a>
+<a href="#contato"><img src="https://img.shields.io/badge/CONTATO-4F46E5?style=for-the-badge" alt="Contato"></a>
 
-  <p>
-    <a href="https://www.linkedin.com/in/marques-wsouza/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Marques Souza" />
-    </a>
-    <a href="#projetos">
-      <img src="https://img.shields.io/badge/Ver_Projetos-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Ver Projetos" />
-    </a>
-    <a href="#contato">
-      <img src="https://img.shields.io/badge/Contato-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Entrar em Contato" />
-    </a>
-  </p>
+<br><br>
+
+<h3>Desenvolvedor Java Júnior &nbsp;|&nbsp; Back-end</h3>
+
+<p>
+Desenvolvo APIs REST e soluções back-end com Java e Spring Boot,<br>
+com foco em código organizado, segurança e boas práticas.
+</p>
+
+<a href="https://www.linkedin.com/in/marques-wsouza/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="#contato"><img src="https://img.shields.io/badge/Fale_comigo-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Contato"></a>
 
 </div>
 
----
+<br>
 
-<a name="sobre-mim"></a>
+## Sobre mim
 
-## 👨‍💻 Sobre mim
+Sou **Marques Souza**, desenvolvedor Java júnior com foco em **back-end**, formado em **Análise e Desenvolvimento de Sistemas** (2024).
 
-Sou **Marques Souza**, **Desenvolvedor Java Júnior** com foco em **Back-end** e formação em **Análise e Desenvolvimento de Sistemas** (concluída em 2024).
+Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dados relacionais e dando atenção à estrutura do código, à validação de dados e ao controle de acesso. Minha experiência vem do desenvolvimento de projetos práticos, publicados aqui no GitHub.
 
-Concentro minha atuação técnica no desenvolvimento de **APIs REST** com **Java** e **Spring Boot**, estruturando regras de negócio claras, autenticação e autorização com **Spring Security**, persistência relacional com **Spring Data JPA / Hibernate** e integração com **PostgreSQL**, **MySQL** e **H2**.
+**No que concentro meu trabalho:**
 
-Construo minha experiência prática por meio de projetos completos — de APIs monolíticas bem documentadas com **Swagger / OpenAPI** a arquiteturas orientadas a eventos com **microsserviços** e **Docker** — sempre priorizando organização arquitetural, tratamento padronizado de exceções, testes automatizados e código limpo.
+- Desenvolvimento back-end com Java e Spring Boot
+- Construção e documentação de APIs REST (Swagger / OpenAPI)
+- Autenticação e autorização com Spring Security e JWT
+- Integração com bancos de dados (PostgreSQL, com H2 para testes)
+- Testes de integração, Docker e geração de relatórios em PDF
+- Qualidade de código e boas práticas
 
----
+<br>
 
-<a name="projetos"></a>
+## Projetos
 
-## 🚀 Projetos em Destaque
-
-> **Nota sobre capturas de tela e links:** Os espaços de imagem abaixo estão preparados para receber capturas reais das interfaces e documentações (`assets/screenshots/`). Os repositórios sem confirmação automática estão sinalizados para inserção da URL exata.
+<!--
+COMO ATUALIZAR ESTA SEÇÃO
+1. Para trocar um placeholder por um screenshot real: salve a imagem em assets/screenshots/
+   (ex.: assets/screenshots/rota-aguas-lindas.png) e altere o atributo src do <img> do projeto.
+2. Onde aparece "Pendente", substitua pelo link real do repositório.
+3. Mantenha width="360" nas imagens para a galeria ficar uniforme.
+-->
 
 <table>
   <tr>
-    <!-- ==================== PROJETO 1: ROTA ÁGUAS LINDAS ==================== -->
+    <!-- 1. ROTA ÁGUAS LINDAS -->
     <td width="50%" valign="top">
-      <div align="center">
-        <!-- Identidade visual: verde, amarelo, branco e azul (inspirada na bandeira de Goiás) -->
-        <img src="./assets/screenshots/rota-aguas-lindas.png" alt="[PENDENTE: Inserir captura real da interface do Rota Águas Lindas]" width="100%" />
-      </div>
-      <h3>1. Rota Águas Lindas</h3>
+      <a href="https://rota-aguas-lindas.pages.dev/">
+        <img src="assets/placeholders/rota-aguas-lindas.svg" alt="Rota Águas Lindas — screenshot pendente" width="360">
+      </a>
+      <h3>Rota Águas Lindas</h3>
+      <p>Aplicação web de consulta de horários de ônibus, com identidade visual própria inspirada nas cores da bandeira de Goiás.</p>
+      <p><sub><b>Stack:</b> a preencher</sub></p>
       <p>
-        Aplicação web para consulta rápida de horários e itinerários de transporte público semiurbano em Águas Lindas de Goiás, com identidade visual inspirada nas cores de Goiás (verde, amarelo, branco e azul).
-      </p>
-      <p>
-        <strong>Tecnologias:</strong> <code>Front-end Web</code> • <code>UI Responsiva</code> • <code>Cloudflare Pages</code>
-      </p>
-      <p>
-        🌐 <a href="https://rota-aguas-lindas.pages.dev/" target="_blank"><strong>Aplicação Publicada</strong></a><br />
-        📂 <strong>Repositório:</strong> <code>[PENDENTE: inserir link do repositório no GitHub]</code>
+        <a href="https://rota-aguas-lindas.pages.dev/"><b>Aplicação publicada</b></a>
+        &nbsp;·&nbsp;
+        Repositório: <i>pendente</i>
       </p>
     </td>
-    <!-- ==================== PROJETO 2: SUPORTE TÉCNICO API ==================== -->
+    <!-- 2. CLÍNICA -->
     <td width="50%" valign="top">
-      <div align="center">
-        <img src="./assets/screenshots/suporte-tecnico.png" alt="[PENDENTE: Inserir captura real do Swagger / arquitetura do Suporte Técnico API]" width="100%" />
-      </div>
-      <h3>2. Suporte Técnico API</h3>
+      <a href="https://github.com/Marques-Souza/Clinica-api">
+        <img src="https://github.com/Marques-Souza/Clinica-api/raw/main/docs/diagrama-entidades.png" alt="Clínica API — diagrama de entidades" width="360">
+      </a>
+      <h3>Clínica</h3>
+      <p>API REST para gerenciamento de clínica: cadastro de pacientes e médicos, agendamento de consultas com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT.</p>
+      <p><sub><b>Stack:</b> Java 21 · Spring Boot · Spring Security · JPA / Hibernate · PostgreSQL · Swagger · Docker</sub></p>
+      <p><sub>Imagem: diagrama de entidades do projeto. Screenshot da interface (Swagger) pendente.</sub></p>
+      <p><a href="https://github.com/Marques-Souza/Clinica-api"><b>Repositório</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <!-- 3. PIZZARIA -->
+    <td width="50%" valign="top">
+      <a href="https://github.com/Marques-Souza/pizzaria-front">
+        <img src="assets/placeholders/pizzaria.svg" alt="Pizzaria — screenshot pendente" width="360">
+      </a>
+      <h3>Pizzaria</h3>
+      <p>Sistema de gerenciamento de pizzaria.</p>
+      <p><sub><b>Stack:</b> a preencher</sub></p>
       <p>
-        API REST para gerenciamento de chamados e atendimento de suporte técnico, estruturada com separação de camadas, controle de acesso por perfis, documentação OpenAPI e testes automatizados.
+        <a href="https://github.com/Marques-Souza/pizzaria-front"><b>Repositório (front-end)</b></a>
+        &nbsp;·&nbsp;
+        Back-end: <i>pendente</i>
       </p>
+    </td>
+    <!-- 4. MICROSSERVIÇOS DE ESTOQUE E VENDAS -->
+    <td width="50%" valign="top">
+      <a href="https://github.com/Marques-Souza/estoque-v2-microservices">
+        <img src="assets/placeholders/microsservicos.svg" alt="Microsserviços de Estoque e Vendas — screenshot pendente" width="360">
+      </a>
+      <h3>Microsserviços de Estoque e Vendas</h3>
+      <p>Sistema de estoque e vendas construído em arquitetura de microsserviços com Java e Spring Boot.</p>
+      <p><sub><b>Stack:</b> Java · Spring Boot</sub></p>
       <p>
-        <strong>Tecnologias:</strong> <code>Java</code> • <code>Spring Boot</code> • <code>Spring Security</code> • <code>JPA</code> • <code>PostgreSQL</code> • <code>Swagger</code> • <code>Docker</code>
-      </p>
-      <p>
-        📂 <strong>Repositório:</strong> <a href="https://github.com/Marques-Souza/suporte-tecnico-api" target="_blank"><code>github.com/Marques-Souza/suporte-tecnico-api</code></a> <em>(confirmar slug exato)</em>
+        <a href="https://github.com/Marques-Souza/estoque-v2-microservices"><b>Repositório (estoque)</b></a>
+        &nbsp;·&nbsp;
+        Vendas: <i>pendente</i>
       </p>
     </td>
   </tr>
-
   <tr>
-    <!-- ==================== PROJETO 3: MICROSSERVIÇOS DE ESTOQUE E VENDAS ==================== -->
+    <!-- 5. PARK API -->
     <td width="50%" valign="top">
-      <div align="center">
-        <img src="./assets/screenshots/microsservicos-estoque-vendas.png" alt="[PENDENTE: Inserir captura real do diagrama/fluxo de Microsserviços de Estoque e Vendas]" width="100%" />
-      </div>
-      <h3>3. Microsserviços de Estoque e Vendas</h3>
-      <p>
-        Arquitetura distribuída composta por serviços independentes de controle de estoque e processamento de vendas, com autenticação JWT, persistência isolada e orquestração em contêineres.
-      </p>
-      <p>
-        <strong>Tecnologias:</strong> <code>Java</code> • <code>Spring Boot</code> • <code>Microsserviços</code> • <code>Spring Security</code> • <code>PostgreSQL</code> • <code>Docker</code>
-      </p>
-      <p>
-        📂 <strong>Repositório:</strong> <code>[PENDENTE: inserir link dos repositórios stock / sistema-venda-microservices]</code>
-      </p>
+      <a href="https://github.com/Marques-Souza/park-api">
+        <img src="assets/placeholders/park-api.svg" alt="Park API — screenshot pendente" width="360">
+      </a>
+      <h3>Park API</h3>
+      <p>API REST de estacionamento: check-in com vaga livre, check-out com cálculo de tarifa e desconto, histórico paginado e relatório em PDF.</p>
+      <p><sub><b>Stack:</b> Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · JasperReports · Swagger · Docker</sub></p>
+      <p><a href="https://github.com/Marques-Souza/park-api"><b>Repositório</b></a></p>
     </td>
-    <!-- ==================== PROJETO 4: PARK API ==================== -->
+    <!-- 6. SUPORTE TÉCNICO -->
     <td width="50%" valign="top">
-      <div align="center">
-        <img src="./assets/screenshots/park-api.png" alt="[PENDENTE: Inserir captura real do Swagger UI da Park API]" width="100%" />
-      </div>
-      <h3>4. Park API</h3>
-      <p>
-        API REST para gestão de estacionamento, controle de vagas, registro de entrada e saída de veículos, cálculo de tarifas e autenticação de usuários por perfil.
-      </p>
-      <p>
-        <strong>Tecnologias:</strong> <code>Java</code> • <code>Spring Boot</code> • <code>Spring Security</code> • <code>Spring Data JPA</code> • <code>MySQL / H2</code> • <code>Swagger</code>
-      </p>
-      <p>
-        📂 <strong>Repositório:</strong> <code>[PENDENTE: inserir link exato do repositório park-api]</code>
-      </p>
-    </td>
-  </tr>
-
-  <tr>
-    <!-- ==================== PROJETO 5: CLÍNICA ==================== -->
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="./assets/screenshots/clinica.png" alt="[PENDENTE: Inserir captura real do sistema de Clínica]" width="100%" />
-      </div>
-      <h3>5. Sistema de Gerenciamento de Clínica</h3>
-      <p>
-        Aplicação full-stack para gestão de pacientes, médicos e agendamento de consultas, com validação de regras de negócio no back-end e interface integrada.
-      </p>
-      <p>
-        <strong>Tecnologias:</strong> <code>Java</code> • <code>Spring Boot</code> • <code>Spring Data JPA</code> • <code>PostgreSQL / MySQL</code> • <code>APIs REST</code>
-      </p>
-      <p>
-        📂 <strong>Repositório:</strong> <code>[PENDENTE: inserir link exato do repositório Clinica-api]</code>
-      </p>
-    </td>
-    <!-- ==================== PROJETO 6: PIZZARIA ==================== -->
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="./assets/screenshots/pizzaria.png" alt="[PENDENTE: Inserir captura real do sistema de Pizzaria]" width="100%" />
-      </div>
-      <h3>6. Sistema de Gerenciamento de Pizzaria</h3>
-      <p>
-        Sistema para controle de pedidos, cardápio, itens e fluxo de atendimento de pizzaria, estruturado com back-end em API REST e persistência relacional.
-      </p>
-      <p>
-        <strong>Tecnologias:</strong> <code>Java</code> • <code>Spring Boot</code> • <code>APIs REST</code> • <code>SQL</code> • <code>Maven</code>
-      </p>
-      <p>
-        📂 <strong>Repositório:</strong> <code>[PENDENTE: inserir link exato do repositório da Pizzaria]</code>
-      </p>
+      <img src="assets/placeholders/suporte-tecnico.svg" alt="Suporte Técnico — screenshot pendente" width="360">
+      <h3>Suporte Técnico</h3>
+      <p>API de gerenciamento de suporte técnico.</p>
+      <p><sub><b>Stack:</b> a preencher</sub></p>
+      <p>Repositório: <i>pendente</i></p>
     </td>
   </tr>
 </table>
 
----
+<br>
 
-<a name="tecnologias"></a>
+## Tecnologias
 
-## 🛠️ Tecnologias & Ferramentas
+**Back-end**
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>⚙️ Back-end</h4>
-      <ul>
-        <li><strong>Java</strong></li>
-        <li><strong>Spring Boot</strong></li>
-        <li><strong>Spring Data JPA</strong></li>
-        <li><strong>Spring Security</strong></li>
-        <li><strong>Hibernate</strong></li>
-        <li><strong>APIs REST</strong></li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🗄️ Banco de Dados</h4>
-      <ul>
-        <li><strong>PostgreSQL</strong></li>
-        <li><strong>MySQL</strong></li>
-        <li><strong>H2 Database</strong></li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🧰 Ferramentas</h4>
-      <ul>
-        <li><strong>Git &amp; GitHub</strong></li>
-        <li><strong>Maven</strong></li>
-        <li><strong>Docker</strong></li>
-        <li><strong>Swagger / OpenAPI</strong></li>
-        <li><strong>IntelliJ IDEA</strong></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<img src="https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Spring_Boot-1F2937?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
+<img src="https://img.shields.io/badge/Spring_Data_JPA-1F2937?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring Data JPA">
+<img src="https://img.shields.io/badge/Spring_Security-1F2937?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security">
+<img src="https://img.shields.io/badge/Hibernate-1F2937?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
+<img src="https://img.shields.io/badge/APIs_REST-1F2937?style=flat-square" alt="APIs REST">
+
+**Banco de dados**
+
+<img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/H2-1F2937?style=flat-square" alt="H2">
+
+**Ferramentas**
+
+<img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Maven-1F2937?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven">
+<img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+<img src="https://img.shields.io/badge/Swagger_/_OpenAPI-1F2937?style=flat-square&logo=swagger&logoColor=85EA2D" alt="Swagger / OpenAPI">
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-1F2937?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+
+<br>
+
+## Contato
+
+<a href="https://www.linkedin.com/in/marques-wsouza/"><img src="https://img.shields.io/badge/LinkedIn-marques--wsouza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/Marques-Souza"><img src="https://img.shields.io/badge/GitHub-Marques--Souza-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="mailto:marques.wsouza357@gmail.com"><img src="https://img.shields.io/badge/E--mail-marques.wsouza357@gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+
+<br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring-security&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</div>
 
----
+<a href="#inicio">Voltar ao topo ↑</a>
 
-<a name="contato"></a>
-
-## 📬 Contato
-
-Estou disponível para oportunidades como **Desenvolvedor Java Júnior / Back-end** e trocas técnicas sobre arquitetura e desenvolvimento de APIs.
-
-* **LinkedIn:** [linkedin.com/in/marques-wsouza](https://www.linkedin.com/in/marques-wsouza/)
-* **GitHub:** [github.com/Marques-Souza](https://github.com/Marques-Souza)
-* **E-mail:** [marques.wsouza357@gmail.com](mailto:marques.wsouza357@gmail.com)
-
----
-
-<div align="center">
-  <p>
-    <a href="#inicio">⬆️ Voltar ao topo</a>
-  </p>
 </div>
