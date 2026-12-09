@@ -143,6 +143,11 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
   <img src="https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge&logo=swagger&logoColor=38BDF8" alt="APIs REST">
 </p>
 
+### Front-end / Web
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+</p>
+
 ### Bancos de dados & Mensageria
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
