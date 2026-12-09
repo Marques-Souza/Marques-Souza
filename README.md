@@ -46,13 +46,13 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
 
 ## Projetos
 
-> **Nota visual:** Apenas *Rota Águas Lindas* e *Clínica* possuem interface/front-end real. As imagens dos demais projetos são **ilustrações visuais** criadas para representar o portfólio.
+*Apenas **Rota Águas Lindas** e **Clínica** possuem interface front-end real. As imagens dos restantes projetos são **ilustrações visuais**.*
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://rota-aguas-lindas.pages.dev/">
-        <img src="rota-aguas-lindas.jpg" alt="Rota Águas Lindas — front-end mobile real" width="360">
+        <img src="rota-aguas-lindas.jpg" alt="Rota Águas Lindas — front-end mobile real" width="100%">
       </a>
       <h3>Rota Águas Lindas</h3>
       <p>Aplicação web mobile-first de consulta de horários de ônibus, com interface própria baseada em dados oficiais.</p>
@@ -65,7 +65,7 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/Clinica-api">
-        <img src="clinica-responsivo.jpeg" alt="Clínica — front-end responsivo desktop e mobile real" width="360">
+        <img src="clinica-responsivo.jpeg" alt="Clínica — front-end responsivo desktop e mobile real" width="100%">
       </a>
       <h3>Clínica</h3>
       <p>API REST para gerenciamento de clínica (cadastro de pacientes e médicos, agendamento com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT) com interface web responsiva.</p>
@@ -76,7 +76,7 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/pizzaria-front">
-        <img src="pizzaria.png" alt="Sistema de Pizzaria — imagem ilustrativa" width="360">
+        <img src="pizzaria.png" alt="Sistema de Pizzaria — imagem ilustrativa" width="100%">
       </a>
       <h3>Pizzaria</h3>
       <p>Sistema de gerenciamento de pedidos, cardápio e fluxo da cozinha.</p>
@@ -89,7 +89,7 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/estoque-v2-microservices">
-        <img src="microsservicos-estoque.png" alt="Microsserviço de Estoque — imagem ilustrativa" width="360">
+        <img src="microsservicos-estoque.png" alt="Microsserviço de Estoque — imagem ilustrativa" width="100%">
       </a>
       <h3>Microsserviço de Estoque</h3>
       <p>Serviço de produtos com baixa automática de estoque a partir de eventos de venda em arquitetura de microsserviços.</p>
@@ -99,7 +99,7 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="microsservicos-vendas.png" alt="Microsserviço de Vendas — imagem ilustrativa" width="360">
+      <img src="microsservicos-vendas.png" alt="Microsserviço de Vendas — imagem ilustrativa" width="100%">
       <h3>Microsserviço de Vendas</h3>
       <p>Serviço de pedidos integrado ao fluxo de eventos e message broker para comunicação entre microsserviços.</p>
       <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java · Spring Boot</sub></p>
@@ -107,7 +107,7 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/park-api">
-        <img src="park-api.png" alt="Park API — imagem ilustrativa" width="360">
+        <img src="park-api.png" alt="Park API — imagem ilustrativa" width="100%">
       </a>
       <h3>Park API</h3>
       <p>API REST de estacionamento: check-in com vaga livre, check-out com cálculo de tarifa e desconto, histórico paginado e relatório em PDF.</p>
@@ -117,7 +117,7 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
   </tr>
   <tr>
     <td width="50%" colspan="2" valign="top">
-      <img src="suporte-tecnico.png" alt="Suporte Técnico — imagem ilustrativa" width="360">
+      <img src="suporte-tecnico.png" alt="Suporte Técnico — imagem ilustrativa" width="100%">
       <h3>Suporte Técnico</h3>
       <p>API REST para gerenciamento de chamados técnicos, filas de atendimento e acompanhamento de status.</p>
       <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
@@ -125,7 +125,6 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
     </td>
   </tr>
 </table>
-
 <br>
 
 ## Tecnologias
