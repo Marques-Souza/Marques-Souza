@@ -42,19 +42,21 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
 - Testes de integração, Docker e geração de relatórios em PDF
 - Qualidade de código e boas práticas
 
-<br>
+<a id="projetos"></a>
 
 ## Projetos
+
+> **Nota visual:** *Rota Águas Lindas* e *Clínica* contam com interface front-end real. As imagens dos demais projetos são **ilustrações visuais** representativas para o portfólio.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://rota-aguas-lindas.pages.dev/">
-        <img src="assets/placeholders/rota-aguas-lindas.svg" alt="Rota Águas Lindas — screenshot pendente" width="360">
+        <img src="assets/projects/rota-aguas-lindas.jpg" alt="Rota Águas Lindas — aplicação mobile" width="360">
       </a>
       <h3>Rota Águas Lindas</h3>
-      <p>Aplicação web de consulta de horários de ônibus, com identidade visual própria inspirada nas cores da bandeira de Goiás.</p>
-      <p><sub><b>Stack:</b> a preencher</sub></p>
+      <p>Aplicação web mobile-first de consulta de horários de ônibus, com identidade visual própria baseada em dados oficiais.</p>
+      <p><sub><b>Front-end real:</b> Aplicação mobile publicada</sub></p>
       <p>
         <a href="https://rota-aguas-lindas.pages.dev/"><b>Aplicação publicada</b></a>
         &nbsp;·&nbsp;
@@ -63,23 +65,22 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/Clinica-api">
-        <img src="https://github.com/Marques-Souza/Clinica-api/raw/main/docs/diagrama-entidades.png" alt="Clínica API — diagrama de entidades" width="360">
+        <img src="assets/projects/clinica-responsivo.jpg" alt="Clínica — visualização responsiva desktop e mobile" width="360">
       </a>
       <h3>Clínica</h3>
-      <p>API REST para gerenciamento de clínica: cadastro de pacientes e médicos, agendamento de consultas com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT.</p>
-      <p><sub><b>Stack:</b> Java 21 · Spring Boot · Spring Security · JPA / Hibernate · PostgreSQL · Swagger · Docker</sub></p>
-      <p><sub>Imagem: diagrama de entidades do projeto. Screenshot da interface (Swagger) pendente.</sub></p>
+      <p>API REST para gerenciamento de clínica (cadastro de pacientes e médicos, agendamento com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT) com interface web responsiva.</p>
+      <p><sub><b>Front-end real:</b> Desktop e mobile · <b>Back-end:</b> Java 21 · Spring Boot · Spring Security · JPA / Hibernate · PostgreSQL · Swagger · Docker</sub></p>
       <p><a href="https://github.com/Marques-Souza/Clinica-api"><b>Repositório</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/pizzaria-front">
-        <img src="assets/placeholders/pizzaria.svg" alt="Pizzaria — screenshot pendente" width="360">
+        <img src="assets/projects/pizzaria.png" alt="Sistema de Pizzaria — arte ilustrativa" width="360">
       </a>
       <h3>Pizzaria</h3>
-      <p>Sistema de gerenciamento de pizzaria.</p>
-      <p><sub><b>Stack:</b> a preencher</sub></p>
+      <p>Sistema de gerenciamento de pedidos, cardápio e fluxo da cozinha.</p>
+      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
       <p>
         <a href="https://github.com/Marques-Souza/pizzaria-front"><b>Repositório (front-end)</b></a>
         &nbsp;·&nbsp;
@@ -88,33 +89,38 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/estoque-v2-microservices">
-        <img src="assets/placeholders/microsservicos.svg" alt="Microsserviços de Estoque e Vendas — screenshot pendente" width="360">
+        <img src="assets/projects/microsservicos-estoque.png" alt="Microsserviço de Estoque — arte ilustrativa" width="360">
       </a>
-      <h3>Microsserviços de Estoque e Vendas</h3>
-      <p>Sistema de estoque e vendas construído em arquitetura de microsserviços com Java e Spring Boot.</p>
-      <p><sub><b>Stack:</b> Java · Spring Boot</sub></p>
-      <p>
-        <a href="https://github.com/Marques-Souza/estoque-v2-microservices"><b>Repositório (estoque)</b></a>
-        &nbsp;·&nbsp;
-        Vendas: <i>pendente</i>
-      </p>
+      <h3>Microsserviço de Estoque</h3>
+      <p>Serviço de produtos com baixa automática de estoque a partir de eventos de venda em arquitetura de microsserviços.</p>
+      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java · Spring Boot</sub></p>
+      <p><a href="https://github.com/Marques-Souza/estoque-v2-microservices"><b>Repositório</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/projects/microsservicos-vendas.png" alt="Microsserviço de Vendas — arte ilustrativa" width="360">
+      <h3>Microsserviço de Vendas</h3>
+      <p>Serviço de pedidos integrado ao fluxo de eventos e message broker para comunicação entre microsserviços.</p>
+      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java · Spring Boot</sub></p>
+      <p>Repositório: <i>pendente</i></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/park-api">
-        <img src="assets/placeholders/park-api.svg" alt="Park API — screenshot pendente" width="360">
+        <img src="assets/projects/park-api.png" alt="Park API — arte ilustrativa" width="360">
       </a>
       <h3>Park API</h3>
       <p>API REST de estacionamento: check-in com vaga livre, check-out com cálculo de tarifa e desconto, histórico paginado e relatório em PDF.</p>
-      <p><sub><b>Stack:</b> Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · JasperReports · Swagger · Docker</sub></p>
+      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · JasperReports · Swagger · Docker</sub></p>
       <p><a href="https://github.com/Marques-Souza/park-api"><b>Repositório</b></a></p>
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/placeholders/suporte-tecnico.svg" alt="Suporte Técnico — screenshot pendente" width="360">
+  </tr>
+  <tr>
+    <td width="50%" colspan="2" valign="top">
+      <img src="assets/projects/suporte-tecnico.png" alt="Suporte Técnico — arte ilustrativa" width="360">
       <h3>Suporte Técnico</h3>
-      <p>API de gerenciamento de suporte técnico.</p>
-      <p><sub><b>Stack:</b> a preencher</sub></p>
+      <p>API REST para gerenciamento de chamados técnicos, filas de atendimento e acompanhamento de status.</p>
+      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
       <p>Repositório: <i>pendente</i></p>
     </td>
   </tr>
