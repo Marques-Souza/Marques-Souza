@@ -129,32 +129,36 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
 </table>
 <br>
 
+<a id="tecnologias"></a>
+
 ## Tecnologias
 
-**Back-end**
+### Back-end
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA">
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate">
+  <img src="https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge&logo=swagger&logoColor=38BDF8" alt="APIs REST">
+</p>
 
-<img src="https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Spring_Boot-1F2937?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
-<img src="https://img.shields.io/badge/Spring_Data_JPA-1F2937?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring Data JPA">
-<img src="https://img.shields.io/badge/Spring_Security-1F2937?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security">
-<img src="https://img.shields.io/badge/Hibernate-1F2937?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
-<img src="https://img.shields.io/badge/APIs_REST-1F2937?style=flat-square" alt="APIs REST">
+### Bancos de dados & Mensageria
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/H2-1E293B?style=for-the-badge&logo=databricks&logoColor=38BDF8" alt="H2">
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka">
+</p>
 
-**Banco de dados**
-
-<img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/H2-1F2937?style=flat-square" alt="H2">
-
-**Ferramentas**
-
-<img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Maven-1F2937?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven">
-<img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
-<img src="https://img.shields.io/badge/Swagger_/_OpenAPI-1F2937?style=flat-square&logo=swagger&logoColor=85EA2D" alt="Swagger / OpenAPI">
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-1F2937?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
-
+### Ferramentas & DevOps
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger / OpenAPI">
+</p>
 <br>
 
 ## Contato
