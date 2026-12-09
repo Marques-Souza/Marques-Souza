@@ -57,35 +57,33 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
       <h3>Rota Águas Lindas</h3>
       <p>Aplicação web mobile-first de consulta de horários de ônibus, com interface própria baseada em dados oficiais.</p>
       <p><sub><b>Front-end real:</b> Aplicação mobile publicada</sub></p>
-      <p>
-        <a href="https://rota-aguas-lindas.pages.dev/"><b>Aplicação publicada</b></a>
-        &nbsp;·&nbsp;
-        Repositório: <i>pendente</i>
-      </p>
+      <p><a href="https://rota-aguas-lindas.pages.dev/"><b>Aplicação publicada</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Marques-Souza/Clinica-api">
+      <a href="https://clinica-pink-nu.vercel.app/login">
         <img src="clinica-responsivo.jpeg" alt="Clínica — front-end responsivo desktop e mobile real" width="100%">
       </a>
       <h3>Clínica</h3>
-      <p>API REST para gerenciamento de clínica (cadastro de pacientes e médicos, agendamento com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT) com interface web responsiva.</p>
+      <p>Sistema de gerenciamento de clínica com front-end responsivo publicado (Vercel) e API REST no ar (Render) para cadastro de pacientes e médicos, agendamento com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT.</p>
       <p><sub><b>Front-end real:</b> Desktop e mobile · <b>Back-end:</b> Java 21 · Spring Boot · Spring Security · JPA / Hibernate · PostgreSQL · Swagger · Docker</sub></p>
-      <p><a href="https://github.com/Marques-Souza/Clinica-api"><b>Repositório</b></a></p>
+      <p>
+        <a href="https://clinica-pink-nu.vercel.app/login"><b>Aplicação publicada</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/Marques-Souza/Clinica-Front"><b>Front-end</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/Marques-Souza/Clinica-api"><b>Back-end</b></a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Marques-Souza/pizzaria-front">
+      <a href="https://github.com/Marques-Souza/pizzaria-api">
         <img src="pizzaria.png" alt="Sistema de Pizzaria — imagem ilustrativa" width="100%">
       </a>
       <h3>Pizzaria</h3>
       <p>Sistema de gerenciamento de pedidos, cardápio e fluxo da cozinha.</p>
       <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
-      <p>
-        <a href="https://github.com/Marques-Souza/pizzaria-front"><b>Repositório (front-end)</b></a>
-        &nbsp;·&nbsp;
-        Back-end: <i>pendente</i>
-      </p>
+      <p><a href="https://github.com/Marques-Souza/pizzaria-api"><b>Repositório</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/estoque-v2-microservices">
@@ -99,11 +97,13 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="microsservicos-vendas.png" alt="Microsserviço de Vendas — imagem ilustrativa" width="100%">
+      <a href="https://github.com/Marques-Souza/venda-microservice">
+        <img src="microsservicos-vendas.png" alt="Microsserviço de Vendas — imagem ilustrativa" width="100%">
+      </a>
       <h3>Microsserviço de Vendas</h3>
       <p>Serviço de pedidos integrado ao fluxo de eventos e message broker para comunicação entre microsserviços.</p>
       <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java · Spring Boot</sub></p>
-      <p>Repositório: <i>pendente</i></p>
+      <p><a href="https://github.com/Marques-Souza/venda-microservice"><b>Repositório</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Marques-Souza/park-api">
@@ -117,11 +117,13 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
   </tr>
   <tr>
     <td width="50%" colspan="2" valign="top">
-      <img src="suporte-tecnico.png" alt="Suporte Técnico — imagem ilustrativa" width="100%">
+      <a href="https://github.com/Marques-Souza/suporte-tecnico-api-v2">
+        <img src="suporte-tecnico.png" alt="Suporte Técnico — imagem ilustrativa" width="100%">
+      </a>
       <h3>Suporte Técnico</h3>
       <p>API REST para gerenciamento de chamados técnicos, filas de atendimento e acompanhamento de status.</p>
       <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
-      <p>Repositório: <i>pendente</i></p>
+      <p><a href="https://github.com/Marques-Souza/suporte-tecnico-api-v2"><b>Repositório</b></a></p>
     </td>
   </tr>
 </table>
