@@ -7,11 +7,11 @@
 
 <br>
 
-<a href="#inicio"><img src="https://img.shields.io/badge/IN%C3%8DCIO-4F46E5?style=for-the-badge" alt="Início"></a>
-<a href="#sobre-mim"><img src="https://img.shields.io/badge/SOBRE_MIM-4F46E5?style=for-the-badge" alt="Sobre mim"></a>
-<a href="#projetos"><img src="https://img.shields.io/badge/PROJETOS-4F46E5?style=for-the-badge" alt="Projetos"></a>
-<a href="#tecnologias"><img src="https://img.shields.io/badge/TECNOLOGIAS-4F46E5?style=for-the-badge" alt="Tecnologias"></a>
-<a href="#contato"><img src="https://img.shields.io/badge/CONTATO-4F46E5?style=for-the-badge" alt="Contato"></a>
+<a href="#inicio"><img src="https://img.shields.io/badge/In%C3%ADcio-161B22?style=flat-square&color=1E293B" alt="Início"></a>
+<a href="#sobre-mim"><img src="https://img.shields.io/badge/Sobre_mim-161B22?style=flat-square&color=1E293B" alt="Sobre mim"></a>
+<a href="#projetos"><img src="https://img.shields.io/badge/Projetos-161B22?style=flat-square&color=312E81" alt="Projetos"></a>
+<a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnologias-161B22?style=flat-square&color=1E3A8A" alt="Tecnologias"></a>
+<a href="#contato"><img src="https://img.shields.io/badge/Contato-161B22?style=flat-square&color=4C1D95" alt="Contato"></a>
 
 <br><br>
 
