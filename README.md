@@ -55,8 +55,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="rota-aguas-lindas.jpg" alt="Rota Águas Lindas — front-end mobile real" width="100%">
       </a>
       <h3>Rota Águas Lindas</h3>
-      <p>Aplicação web mobile-first de consulta de horários de ônibus, com interface própria baseada em dados oficiais.</p>
-      <p><sub><b>Front-end real:</b> Aplicação mobile publicada</sub></p>
+      <p>Aplicação web mobile-first de consulta de horários de ônibus com base em dados oficiais.</p>
+      <p><sub><b>Visual:</b> Front-end real (mobile) · <b>Stack:</b> Web mobile-first</sub></p>
       <p><a href="https://rota-aguas-lindas.pages.dev/"><b>Aplicação publicada</b></a></p>
     </td>
     <td width="50%" valign="top">
@@ -64,8 +64,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="clinica-responsivo.jpeg" alt="Clínica — front-end responsivo desktop e mobile real" width="100%">
       </a>
       <h3>Clínica</h3>
-      <p>Sistema de gerenciamento de clínica com front-end responsivo publicado (Vercel) e API REST no ar (Render) para cadastro de pacientes e médicos, agendamento com verificação de conflito de horário, relatórios em PDF e acesso por perfil com JWT.</p>
-      <p><sub><b>Front-end real:</b> Desktop e mobile · <b>Back-end:</b> Java 21 · Spring Boot · Spring Security · JPA / Hibernate · PostgreSQL · Swagger · Docker</sub></p>
+      <p>Sistema de gerenciamento de clínica com cadastro, agendamentos, controle de conflitos, PDF e autenticação JWT.</p>
+      <p><sub><b>Visual:</b> Front-end real (desktop e mobile) · <b>Stack:</b> Java · Spring Boot · Spring Security · JPA · PostgreSQL · Docker</sub></p>
       <p>
         <a href="https://clinica-pink-nu.vercel.app/login"><b>Aplicação publicada</b></a>
         &nbsp;·&nbsp;
@@ -81,8 +81,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="pizzaria.png" alt="Sistema de Pizzaria — imagem ilustrativa" width="100%">
       </a>
       <h3>Pizzaria</h3>
-      <p>Sistema de gerenciamento de pedidos, cardápio e fluxo da cozinha.</p>
-      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
+      <p>Sistema de gerenciamento de pedidos, cardápio e fluxo de preparo da cozinha.</p>
+      <p><sub><b>Visual:</b> Imagem ilustrativa · <b>Stack:</b> A definir</sub></p>
       <p><a href="https://github.com/Marques-Souza/pizzaria-api"><b>Repositório</b></a></p>
     </td>
     <td width="50%" valign="top">
@@ -90,8 +90,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="microsservicos-estoque.png" alt="Microsserviço de Estoque — imagem ilustrativa" width="100%">
       </a>
       <h3>Microsserviço de Estoque</h3>
-      <p>Serviço de produtos com baixa automática de estoque a partir de eventos de venda em arquitetura de microsserviços.</p>
-      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java · Spring Boot</sub></p>
+      <p>Serviço de produtos com baixa automática de estoque acionada por eventos de venda.</p>
+      <p><sub><b>Visual:</b> Imagem ilustrativa · <b>Stack:</b> Java · Spring Boot</sub></p>
       <p><a href="https://github.com/Marques-Souza/estoque-v2-microservices"><b>Repositório</b></a></p>
     </td>
   </tr>
@@ -101,8 +101,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="microsservicos-vendas.png" alt="Microsserviço de Vendas — imagem ilustrativa" width="100%">
       </a>
       <h3>Microsserviço de Vendas</h3>
-      <p>Serviço de pedidos integrado ao fluxo de eventos e message broker para comunicação entre microsserviços.</p>
-      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java · Spring Boot</sub></p>
+      <p>Serviço de vendas integrado a eventos e message broker para comunicação assíncrona.</p>
+      <p><sub><b>Visual:</b> Imagem ilustrativa · <b>Stack:</b> Java · Spring Boot</sub></p>
       <p><a href="https://github.com/Marques-Souza/venda-microservice"><b>Repositório</b></a></p>
     </td>
     <td width="50%" valign="top">
@@ -110,8 +110,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="park-api.png" alt="Park API — imagem ilustrativa" width="100%">
       </a>
       <h3>Park API</h3>
-      <p>API REST de estacionamento: check-in com vaga livre, check-out com cálculo de tarifa e desconto, histórico paginado e relatório em PDF.</p>
-      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · JasperReports · Swagger · Docker</sub></p>
+      <p>API REST de estacionamento com check-in, check-out, cálculo de cobrança, histórico e relatório em PDF.</p>
+      <p><sub><b>Visual:</b> Imagem ilustrativa · <b>Stack:</b> Java · Spring Boot · Spring Security · PostgreSQL · JasperReports · Docker</sub></p>
       <p><a href="https://github.com/Marques-Souza/park-api"><b>Repositório</b></a></p>
     </td>
   </tr>
@@ -121,8 +121,8 @@ Construo APIs REST com **Java** e **Spring Boot**, integrando-as a bancos de dad
         <img src="suporte-tecnico.png" alt="Suporte Técnico — imagem ilustrativa" width="100%">
       </a>
       <h3>Suporte Técnico</h3>
-      <p>API REST para gerenciamento de chamados técnicos, filas de atendimento e acompanhamento de status.</p>
-      <p><sub><b>Imagem ilustrativa</b> · <b>Stack:</b> a preencher</sub></p>
+      <p>API REST para gerenciamento de chamados técnicos, filas de atendimento e status.</p>
+      <p><sub><b>Visual:</b> Imagem ilustrativa · <b>Stack:</b> A definir</sub></p>
       <p><a href="https://github.com/Marques-Souza/suporte-tecnico-api-v2"><b>Repositório</b></a></p>
     </td>
   </tr>
